@@ -1,6 +1,10 @@
 # XARION / pasetors
 
-A maintained copy in the XARION project collection. The existing contributor history and license notices are preserved. Changes made in this copy will be documented here when verified.
+> PASETOrs: PASETO tokens in pure Rust
+
+**Rust** &nbsp;·&nbsp; **MIT** &nbsp;·&nbsp; XARION project collection
+
+This repository keeps the existing license and copyright notices. Project-specific changes in this copy will be documented as they are verified.
 
 ---
 
